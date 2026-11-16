@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>SEO-настройка страницы курса — Амальгама</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>.kit{max-width:900px;padding:56px 0 90px}.kit h1{font-size:clamp(34px,5vw,52px);margin-bottom:12px}.kit h2{font-size:30px;margin:40px 0 12px}.kit p,.kit li{color:var(--muted);margin-bottom:8px;font-size:15.5px}.kit ul{padding-left:20px;margin-bottom:10px}.kit .box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 22px;margin:12px 0}.kit code,.kit pre{background:var(--bg2);border-radius:8px;font-size:13px;color:var(--ink)}.kit code{padding:2px 7px;word-break:break-all}.kit pre{padding:14px;overflow:auto;white-space:pre-wrap;word-break:break-word}.warn{border-color:var(--gold)!important}.kit table{width:100%;border-collapse:collapse;font-size:14.5px}.kit td,.kit th{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}.kit th{color:var(--gold);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}</style></head>
+<body><div class="container kit">
+<span class="eyebrow">SEO для школы «Амальгама»</span>
+<h1>SEO-настройка страницы курса</h1>
+<p class="lead">Что мы нашли на странице и что нужно поставить в настройках платформы, чтобы курс находили в поиске. Всё ниже готово для копирования.</p>
+
+<h2>1. Что нашли при проверке</h2>
+<div class="box warn"><ul>
+<li><b>Пустое описание.</b> На странице <code>/hermes-landing</code> поле <code>meta description</code> пустое, и в Open Graph описание тоже пустое: поисковик и соцсети берут случайный кусок текста.</li>
+<li><b>Дубль страницы.</b> Основная страница курса <code>/Hermes</code> указывает на себя как на главную (canonical). У <code>/hermes-landing</code> canonical не задан, значит две страницы почти одинакового содержания конкурируют друг с другом.</li>
+<li><b>Нет структурированных данных</b> (цена, даты, формат курса), поэтому курс не может показаться в поиске расширенным сниппетом.</li>
+</ul></div>
+
+<h2>2. Что поставить в настройках страницы</h2>
+<table>
+<tr><th>Поле</th><th>Значение</th></tr>
+<tr><td>Title (до 70 знаков)</td><td><code>Мистерии Гермеса — онлайн-курс о герметической традиции | Амальгама</code></td></tr>
+<tr><td>Description (до 160)</td><td><code>Онлайн-курс «Мистерии Гермеса»: 12 встреч с 12 преподавателями о Гермесе и герметической традиции. Мифология, источники, психология, практика. От 10 500 ₽</code></td></tr>
+<tr><td>OG title / OG description</td><td>те же значения</td></tr>
+<tr><td>Canonical</td><td>Если страница нужна только для рекламы: <code>https://amalgama660.ru/Hermes</code> (или <code>noindex</code>). Если нужно, чтобы в поиске жила именно она: canonical на себя, а у <code>/Hermes</code> убрать конкурирующие запросы.</td></tr>
+</table>
+<p><b>Рекомендация:</b> для страницы под рекламу поставьте canonical на <code>/Hermes</code>. Рекламу это не затрагивает, а поисковый вес остаётся у одной страницы.</p>
+
+<h2>3. Структурированные данные</h2>
+<p>Они уже встроены в код страницы из архива. Если платформа вырезает скрипты, вставьте блок ниже в настройки страницы («HTML в head») или в обычный HTML-блок. После вставки проверьте разметку валидатором микроразметки Яндекса.</p>
+<pre>&lt;script type="application/ld+json"&gt;
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "Мистерии Гермеса",
+    "description": "Онлайн-курс «Мистерии Гермеса»: 12 встреч с 12 преподавателями о Гермесе и герметической традиции. Мифология, источники, психология, практика. От 10 500 ₽",
+    "inLanguage": "ru",
+    "provider": {
+      "@type": "Organization",
+      "name": "Онлайн-школа «Амальгама»",
+      "url": "https://amalgama660.ru/"
+    },
+    "url": "https://amalgama660.ru/Hermes",
+    "hasCourseInstance": {
+      "@type": "CourseInstance",
+      "courseMode": "online",
+      "startDate": "2026-11-11",
+      "endDate": "2027-01-27"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Полный курс",
+        "price": "30000",
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock",
+        "url": "https://amalgama660.ru/Hermes"
+      },
+      {
+        "@type": "Offer",
+        "name": "Первые 28 дней",
+        "price": "10500",
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock",
+        "url": "https://amalgama660.ru/Hermes"
+      },
+      {
+        "@type": "Offer",
+        "name": "Гермес + Геката",
+        "price": "52900",
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock",
+        "url": "https://amalgama660.ru/Hermes"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Что, если я не смогу быть на эфире?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Будет запись. На полном курсе и в пакете с Гекатой записи доступны бессрочно. На тарифе «Первые 28 дней» — четыре встречи до 8 декабря."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Нужна ли подготовка?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Курс рассчитан и на новичков, и на практиков: первый этап даёт основания и первоисточники, дальше углубляемся. Знание традиции заранее не требуется."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Будет ли практика?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Да: алтарь, ритуальный ящичек, гимны, разбор структуры ритуала и договора с Гермесом, две авторские медитации."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Будет ли второй поток?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Нет. В таком формате, с этим составом из двенадцати преподавателей, курс повторяться не будет."
+        }
+      }
+    ]
+  }
+]
+&lt;/script&gt;</pre>
+
+<h2>4. Семантическое ядро</h2>
+<p>Частоты я не проверял: доступа к Вордстату у нас нет, поэтому уточните их на <code>wordstat.yandex.ru</code> и оставьте группы с реальным спросом.</p>
+<table>
+<tr><th>Группа</th><th>Запросы</th></tr>
+<tr><td>Прямой</td><td>мистерии гермеса, курс про гермеса, гермес курс онлайн</td></tr>
+<tr><td>Тема</td><td>герметизм обучение, герметическая традиция, герметизм для начинающих, гермес трисмегист курс</td></tr>
+<tr><td>Источники</td><td>орфические гимны, греческие магические папирусы, гермес в мифологии</td></tr>
+<tr><td>Психология</td><td>архетип меркурия, архетип гермеса, юнгианская психология курс</td></tr>
+<tr><td>Школа</td><td>онлайн-школа мифологии и символизма, курсы по мифологии онлайн</td></tr>
+</table>
+<p>Минус-слова для рекламы и оценки спроса: бесплатно, реферат, скачать, торрент, фильм, hermes сумка, духи, ремень, шарф, магазин.</p>
+
+<h2>5. Структура заголовков</h2>
+<ul><li>H1: <b>Мистерии Гермеса</b> (один на странице).</li><li>H2: «Почему этот курс», «Программа», «Преподаватели», «Практика», «Тарифы», «Вопросы».</li><li>Ключевые слова — в H1, первом абзаце и подзаголовках, без повторов ради повторов.</li></ul>
+
+<h2>6. Что сделать в Вебмастере</h2>
+<ul>
+<li>Проверить, что <code>/Hermes</code> в индексе, а <code>/hermes-landing</code> с ней не конкурирует.</li>
+<li>Через неделю после вставки разметки проверить блок структурированных данных на ошибки.</li>
+<li>Поставить внутренние ссылки на курс с главной страницы школы и со страниц курсов того же направления (Козуб, Дайс, Сурина), где это уместно.</li>
+<li>Через 2–4 недели смотреть показы и позиции по прямым запросам.</li>
+</ul>
+<p>Результаты в поиске обычно приходят через 2–4 месяца. Гарантировать позиции нельзя.</p>
+<p style="margin-top:28px"><a href="index.html" style="color:var(--em);text-decoration:underline">← К странице курса</a></p>
+</div></body></html>
