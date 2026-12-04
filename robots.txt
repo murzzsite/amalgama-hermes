@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /amalgama-hermes/blog/preview/
+
+Sitemap: https://murzzsite.github.io/amalgama-hermes/sitemap.xml

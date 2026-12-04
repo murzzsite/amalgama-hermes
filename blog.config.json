@@ -1,0 +1,39 @@
+{
+  "siteName": "Амальгама",
+  "siteUrl": "https://murzzsite.github.io/amalgama-hermes",
+  "lang": "ru",
+  "repo": "murzzsite/amalgama-hermes",
+  "ref": "",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о герметизме, античной мифологии, Гермесе, Гекате и западной эзотерической традиции",
+  "homeTitle": "Статьи блога",
+  "author": {
+    "name": "Онлайн-школа «Амальгама»",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Хотите изучать традицию глубже?",
+  "ctaText": "Посмотрите программу курса «Мистерии Гермеса» или напишите Юлии Трусовой в Telegram, если остались вопросы.",
+  "ctaButton": "Программа курса",
+  "ctaUrl": "/#program",
+  "disclaimer": "Материал носит познавательный характер и не является религиозной, медицинской или психологической консультацией.",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/hekata.html"
+  ],
+  "indexNowKey": "bff344967fc3e7ba0ea99638ae3d9c58",
+  "previewSecret": "a003429aba1e5c3f",
+  "theme": {
+    "bg": "var(--bg)",
+    "surface": "var(--card)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--line)",
+    "accent": "var(--em)",
+    "accent-soft": "color-mix(in srgb, var(--em) 10%, #ffffff)"
+  }
+}
