@@ -1,9 +1,31 @@
 {
   "site": "https://murzzsite.github.io/amalgama-hermes",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "awaiting": [],
-  "scheduled": [],
+  "scheduled": [
+    {
+      "slug": "boginya-gekata",
+      "title": "Богиня Геката: кто она, эпитеты и символы (ключ, факел, перекрёсток)",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "grecheskie-magicheskie-papirusy",
+      "title": "Греческие магические папирусы: что это и что в них говорится о Гекате и Гермесе",
+      "date": "2026-12-30"
+    },
+    {
+      "slug": "izumrudnaya-skrizhal",
+      "title": "Изумрудная скрижаль: текст, история и что значит «что вверху, то и внизу»",
+      "date": "2026-12-23"
+    }
+  ],
   "published": [
+    {
+      "slug": "germes-trismegist-kto-takoi",
+      "title": "Кто такой Гермес Трисмегист и почему его называют Трижды величайшим",
+      "url": "https://murzzsite.github.io/amalgama-hermes/blog/germes-trismegist-kto-takoi/",
+      "date": "2026-12-09"
+    },
     {
       "slug": "chto-takoe-germetizm",
       "title": "Что такое герметизм: объясняем простыми словами",
