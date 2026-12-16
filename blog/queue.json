@@ -1,13 +1,8 @@
 {
   "site": "https://murzzsite.github.io/amalgama-hermes",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "boginya-gekata",
-      "title": "Богиня Геката: кто она, эпитеты и символы (ключ, факел, перекрёсток)",
-      "date": "2026-12-16"
-    },
     {
       "slug": "grecheskie-magicheskie-papirusy",
       "title": "Греческие магические папирусы: что это и что в них говорится о Гекате и Гермесе",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "boginya-gekata",
+      "title": "Богиня Геката: кто она, эпитеты и символы (ключ, факел, перекрёсток)",
+      "url": "https://murzzsite.github.io/amalgama-hermes/blog/boginya-gekata/",
+      "date": "2026-12-16"
+    },
     {
       "slug": "germes-trismegist-kto-takoi",
       "title": "Кто такой Гермес Трисмегист и почему его называют Трижды величайшим",
