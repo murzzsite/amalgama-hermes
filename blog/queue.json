@@ -1,20 +1,21 @@
 {
   "site": "https://murzzsite.github.io/amalgama-hermes",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [],
   "scheduled": [
     {
       "slug": "grecheskie-magicheskie-papirusy",
       "title": "Греческие магические папирусы: что это и что в них говорится о Гекате и Гермесе",
       "date": "2026-12-30"
-    },
-    {
-      "slug": "izumrudnaya-skrizhal",
-      "title": "Изумрудная скрижаль: текст, история и что значит «что вверху, то и внизу»",
-      "date": "2026-12-23"
     }
   ],
   "published": [
+    {
+      "slug": "izumrudnaya-skrizhal",
+      "title": "Изумрудная скрижаль: текст, история и что значит «что вверху, то и внизу»",
+      "url": "https://murzzsite.github.io/amalgama-hermes/blog/izumrudnaya-skrizhal/",
+      "date": "2026-12-23"
+    },
     {
       "slug": "boginya-gekata",
       "title": "Богиня Геката: кто она, эпитеты и символы (ключ, факел, перекрёсток)",
